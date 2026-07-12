@@ -12,7 +12,7 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("Pokemon Academy Life Forever")
+define config.name = _("Pokemon Academy Life Forever Test 6")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set
@@ -23,7 +23,7 @@ define gui.show_name = True
 
 ## The version of the game.
 
-define config.version = "6.24.2026"
+define config.version = "Week 10 (Built from 6.24.2026)"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -144,14 +144,14 @@ default preferences.afm_time = 15
 ## This generally should not be changed, and if it is, should always be a
 ## literal string, not an expression.
 
-define config.save_directory = "PokemonAcademyLifeForever-1669680814"
+define config.save_directory = "PokemonAcademyLifeForever-Test6"
 
 
 ## Icon ########################################################################
 ##
 ## The icon displayed on the taskbar or dock.
 
-define config.window_icon = "gui/window_icon.webp"
+define config.window_icon = "gui/test_icon.webp"
 
 
 ## Build configuration #########################################################
